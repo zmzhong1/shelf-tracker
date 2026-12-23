@@ -2,6 +2,7 @@ node_modules/
 .clasp.json
 .DS_Store
 .playwright-cli/
+preview.html
 apps-script/preview.html
 .firebase/
 *-debug.log
